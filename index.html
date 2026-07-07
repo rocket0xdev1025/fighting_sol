@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Attack on Pumpfun — $AOP</title>
+  <meta name="description" content="Attack on Pumpfun | $ANSEM degen charging the walls. $AOP on Solana.">
+  <meta property="og:title" content="Attack on Pumpfun — $AOP">
+  <meta property="og:description" content="First target in sight. The $ANSEM degen army charges the walls of Pump.fun.">
+  <meta property="og:image" content="./banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Pirata+One&family=Rajdhani:wght@500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <canvas id="emberCanvas" aria-hidden="true"></canvas>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="fire-vignette" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="main-nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">
+        <img src="logo.png" alt="Attack on Pumpfun">
+        <div class="nav-brand-text">
+          <strong>AOP</strong>
+          <span>Attack on Pumpfun</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#howtobuy">How to Buy</a></li>
+        <li><a href="#chart">Chart</a></li>
+        <li><a href="#joinus">Join Us</a></li>
+      </ul>
+
+      <div class="nav-cta-wrap">
+        <a href="#" class="nav-cta" data-pump-link target="_blank" rel="noopener">
+          <img src="assets/svg/pumpswap.svg" alt="">
+          Buy <span data-symbol>$AOP</span>
+        </a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="section" id="hero">
+    <div class="hero-video-wrap">
+      <video id="heroVideo" autoplay muted loop playsinline poster="logo.png">
+        <source src="video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-video-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-kanji" data-parallax="0.08">進撃のパンプ</p>
+
+      <div class="hero-logo-wrap reveal">
+        <img src="logo.png" alt="Attack on Pumpfun" class="hero-logo">
+      </div>
+
+      <h1 class="hero-title reveal reveal-delay-1">Attack on Pumpfun</h1>
+      <p class="hero-symbol reveal reveal-delay-1" data-symbol>$AOP</p>
+      <p class="hero-tagline reveal reveal-delay-2">
+        Attack on Pumpfun | $ANSEM degen charging the walls 🐂🔥
+      </p>
+
+      <div class="hero-actions reveal reveal-delay-3">
+        <a href="#" class="btn-primary" data-pump-link target="_blank" rel="noopener">
+          <img src="assets/svg/pumpswap.svg" alt="">
+          <span>Buy <span data-symbol>$AOP</span></span>
+        </a>
+        <a href="#" class="btn-secondary" data-chart-link target="_blank" rel="noopener">
+          <img src="assets/svg/dexscreener.svg" alt="">
+          <span>View Chart</span>
+        </a>
+        <a href="#" class="btn-secondary" data-tg-link target="_blank" rel="noopener">
+          <img src="assets/svg/telegram.svg" alt="">
+          <span>Telegram</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Descend</span>
+      <div class="arrow"></div>
+    </div>
+  </section>
+
+  <!-- Contract -->
+  <div class="contract-bar">
+    <div class="section-inner">
+      <div class="contract-row">
+        <div class="contract-box">
+          <span id="contractDisplay" class="contract-text">Contract coming soon</span>
+        </div>
+        <button type="button" class="btn-copy" id="copyContract"><span>Copy CA</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wall-divider" aria-hidden="true"></div>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p class="section-tag"><span class="live-dot"></span> Intel Briefing</p>
+          <h2 class="section-title">Charge the <span class="accent">Walls</span></h2>
+          <span class="symbol-badge" data-symbol>$AOP</span>
+          <p class="lead">Attack on Pumpfun | $ANSEM degen charging the walls 🐂🔥</p>
+          <p>
+            Attack on Pumpfun is the epic crypto rebellion inspired by Attack on Titan. Led by Ansem, the $ANSEM
+            community has sighted the first target and is charging the walls of Pump.fun with bull power. Join the
+            degen army as we break free, meme hard, and push $ANSEM to billions. First target in sight – the
+            revolution starts now! Bulls unite under the banner of freedom on Solana. 🐂🀄️ Join the charge today!
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="val">$ANSEM</span>
+              <span class="lbl">Community</span>
+            </div>
+            <div class="stat-card">
+              <span class="val">BULL</span>
+              <span class="lbl">Power</span>
+            </div>
+            <div class="stat-card">
+              <span class="val">SOL</span>
+              <span class="lbl">Chain</span>
+            </div>
+          </div>
+
+          <div class="about-btns">
+            <a href="#" class="btn-primary" data-pump-link target="_blank" rel="noopener">
+              <img src="assets/svg/pumpswap.svg" alt="">
+              <span>Buy <span data-symbol>$AOP</span></span>
+            </a>
+            <a href="#" class="btn-secondary" data-x-link target="_blank" rel="noopener">
+              <img src="assets/svg/x.svg" alt="">
+              <span>Follow on X</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-visual reveal reveal-delay-2">
+          <div class="about-frame-glow"></div>
+          <div class="about-frame">
+            <img src="logo.png" alt="Attack on Pumpfun character art">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wall-divider" aria-hidden="true"></div>
+
+  <!-- Signal -->
+  <section class="section" id="signal">
+    <div class="section-inner">
+      <div class="signal-header reveal">
+        <p class="section-tag"><span class="live-dot"></span> Live Signal</p>
+        <h2 class="section-title">Target <span class="accent">Locked</span></h2>
+      </div>
+
+      <article class="tweet-card reveal reveal-delay-1">
+        <div class="tweet-card-inner">
+          <div class="tweet-frame">
+            <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true" data-lang="en">
+              <a href="https://x.com/blknoiz06/status/2074100341155434793"></a>
+            </blockquote>
+          </div>
+          <a class="tweet-link" href="https://x.com/blknoiz06/status/2074100341155434793" target="_blank" rel="noopener">
+            <img src="assets/svg/x.svg" alt="">
+            View on X
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="wall-divider" aria-hidden="true"></div>
+
+  <!-- How to Buy -->
+  <section class="section" id="howtobuy">
+    <div class="section-inner">
+      <div class="steps-header reveal">
+        <p class="section-tag"><span class="live-dot"></span> Deployment Protocol</p>
+        <h2 class="section-title">How to <span class="accent">Buy</span></h2>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card reveal">
+          <div class="step-num">I</div>
+          <h3>Get a Wallet</h3>
+          <p>Download Phantom or your preferred Solana wallet. Fund it with SOL to prepare for battle.</p>
+          <img src="assets/svg/phantom.svg" alt="Phantom Wallet" class="step-logo">
+        </article>
+
+        <article class="step-card reveal reveal-delay-1">
+          <div class="step-num">II</div>
+          <h3>Open PumpSwap</h3>
+          <p>Visit PumpSwap, connect your wallet, and navigate to the swap interface.</p>
+          <img src="assets/svg/pumpswap.svg" alt="PumpSwap" class="step-logo">
+        </article>
+
+        <article class="step-card reveal reveal-delay-2">
+          <div class="step-num">III</div>
+          <h3>Swap for AOP</h3>
+          <p>Paste the contract address or search for AOP. Confirm the swap and claim your position.</p>
+          <img src="assets/svg/solana.svg" alt="Solana" class="step-logo">
+        </article>
+
+        <article class="step-card reveal reveal-delay-3">
+          <div class="step-num">IV</div>
+          <h3>Join the Siege</h3>
+          <p>Follow on X, join Telegram, and watch the chart. Welcome to the wall breach.</p>
+          <img src="assets/svg/x.svg" alt="X" class="step-logo">
+        </article>
+      </div>
+
+      <div class="ticker-bar reveal">
+        <div class="ticker-track">
+          <span><strong>$AOP</strong> on Solana</span>
+          <span>$ANSEM degen army charging the walls</span>
+          <span><strong>Attack on Pumpfun</strong> — first target in sight</span>
+          <span>PumpSwap live</span>
+          <span>DexScreener tracking</span>
+          <span><strong>$AOP</strong> on Solana</span>
+          <span>$ANSEM degen army charging the walls</span>
+          <span><strong>Attack on Pumpfun</strong> — first target in sight</span>
+          <span>PumpSwap live</span>
+          <span>DexScreener tracking</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wall-divider" aria-hidden="true"></div>
+
+  <!-- Chart -->
+  <section class="section" id="chart">
+    <div class="section-inner">
+      <div class="chart-header reveal">
+        <p class="section-tag"><span class="live-dot"></span> Live Feed</p>
+        <h2 class="section-title">Price <span class="accent">Chart</span></h2>
+      </div>
+
+      <div class="chart-panel reveal reveal-delay-1">
+        <div class="chart-panel-top">
+          <div class="kicker">
+            <span class="live-dot"></span>
+            <span>DexScreener</span>
+            <span style="opacity:0.4">/</span>
+            <span>Solana</span>
+          </div>
+          <a href="#" class="chart-link-btn" data-chart-link target="_blank" rel="noopener">
+            <img src="assets/svg/dexscreener.svg" alt="">
+            Open DexScreener
+          </a>
+        </div>
+
+        <div class="chart-embed-wrap">
+          <iframe
+            id="dexscreener-embed"
+            title="AOP DexScreener Chart"
+            src=""
+            allow="clipboard-write"
+            loading="lazy"
+            hidden
+          ></iframe>
+          <div id="chartPlaceholder" class="chart-placeholder">
+            <img src="assets/svg/dexscreener.svg" alt="">
+            <p>Set contract address in js/config.js to load chart</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wall-divider" aria-hidden="true"></div>
+
+  <!-- Join Us -->
+  <section class="section" id="joinus">
+    <div class="join-bg-accent" aria-hidden="true"></div>
+    <div class="section-inner">
+      <div class="join-header reveal">
+        <p class="section-tag"><span class="live-dot"></span> Recruit Station</p>
+        <h2 class="section-title">Join <span class="accent">Us</span></h2>
+      </div>
+
+      <div class="join-grid">
+        <div class="join-banner-wrap reveal">
+          <img src="banner.png" alt="Attack on Pumpfun banner" class="join-banner">
+        </div>
+
+        <div class="join-copy reveal reveal-delay-1">
+          <h3>Join the Charge.</h3>
+          <p>
+            Attack on Pumpfun is the epic crypto rebellion on Solana. Led by Ansem, the $ANSEM community has
+            sighted the first target and is charging the walls of Pump.fun with bull power.
+          </p>
+          <p>
+            Join the degen army. Break free, meme hard, and push $ANSEM to billions. The revolution starts now —
+            bulls unite under the banner of freedom.
+          </p>
+
+          <div class="social-row">
+            <a href="#" class="social-chip" data-x-link target="_blank" rel="noopener">
+              <img src="assets/svg/x.svg" alt="">
+              X / Twitter
+            </a>
+            <a href="#" class="social-chip" data-tg-link target="_blank" rel="noopener">
+              <img src="assets/svg/telegram.svg" alt="">
+              Telegram
+            </a>
+            <a href="#" class="social-chip" data-pump-link target="_blank" rel="noopener">
+              <img src="assets/svg/pumpswap.svg" alt="">
+              PumpSwap
+            </a>
+            <a href="#" class="social-chip" data-chart-link target="_blank" rel="noopener">
+              <img src="assets/svg/dexscreener.svg" alt="">
+              DexScreener
+            </a>
+          </div>
+
+          <div class="join-btns">
+            <a href="#" class="btn-primary" data-tg-link target="_blank" rel="noopener">
+              <img src="assets/svg/telegram.svg" alt="">
+              <span>Join Telegram</span>
+            </a>
+            <a href="#" class="btn-secondary" data-x-link target="_blank" rel="noopener">
+              <img src="assets/svg/x.svg" alt="">
+              <span>Follow on X</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="">
+        <p>Attack on Pumpfun | $ANSEM degen charging the walls 🐂🔥</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" data-x-link target="_blank" rel="noopener">X</a>
+        <a href="#" data-tg-link target="_blank" rel="noopener">Telegram</a>
+        <a href="#" data-pump-link target="_blank" rel="noopener">PumpSwap</a>
+        <a href="#" data-chart-link target="_blank" rel="noopener">DexScreener</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Attack on Pumpfun. All rights reserved. Not financial advice.</p>
+    </div>
+  </footer>
+
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
